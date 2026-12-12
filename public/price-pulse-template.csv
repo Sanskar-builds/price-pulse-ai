@@ -1,0 +1,4 @@
+name,sku,category,cost,price,stock,salesMonth1,salesMonth2,salesMonth3,unitsLastMonth,marketMedian,source,sourceDate
+Organic Almond Butter,PAN-014,Pantry,373,549,42,36,33,31,31,519,Synthetic GreenLeaf demo,2026-12-12
+Cold-Pressed Coconut Oil,OIL-008,Oils,315,399,68,18,24,31,31,429,Synthetic GreenLeaf demo,2026-12-12
+Wildflower Honey 500 g,SWT-021,Sweeteners,204,329,27,22,22,22,22,325,Synthetic GreenLeaf demo,2026-12-12

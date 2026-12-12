@@ -1,0 +1,2 @@
+import {NextResponse} from "next/server";import {priceHistory,visibleProducts} from "@/lib/insights";
+export async function GET(req:Request){const list=await visibleProducts(),id=new URL(req.url).searchParams.get("productId"),products=id?list.filter(p=>p.id===id):list;return NextResponse.json({products:products.map(p=>({id:p.id,name:p.name,sku:p.sku})),histories:products.map(priceHistory),asOf:new Date().toISOString(),refreshSeconds:15})}
